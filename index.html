@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Gratitude Journal - 28 Days</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <h2>🙏 28-Day Gratitude Challenge</h2>
+    
+    <label for="daySelect">Select Day:</label>
+    <select id="daySelect" onchange="loadPrompt()">
+        <script>
+            for (let i = 1; i <= 28; i++) {
+                document.write(`<option value="${i}">Day ${i}</option>`);
+            }
+        </script>
+    </select>
+
+    <h3 id="dayPrompt">✨ Your Daily Gratitude Prompt Appears Here ✨</h3>
+    
+    <textarea id="gratitudeText" placeholder="Write your gratitude entry..."></textarea>
+    <button onclick="saveEntry()">Save Entry</button>
+
+    <h3>Your Entries:</h3>
+    <div id="journalEntries"></div>
+</body>
+</html>
